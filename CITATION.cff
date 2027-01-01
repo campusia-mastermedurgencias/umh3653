@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "umh3653: laboratorios interactivos de Cirugía en la urgencia y emergencia médicas II"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 url: "https://campusia-mastermedurgencias.github.io/umh3653/"
 repository-code: "https://github.com/campusia-mastermedurgencias/umh3653"
